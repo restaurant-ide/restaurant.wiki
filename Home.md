@@ -1,1 +1,1 @@
-Welcome to the restaurant wiki!
+# Welcome to the restaurant wiki!
