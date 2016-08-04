@@ -16,5 +16,8 @@ user@host$ rvm install 2.1 # or what ruby version you want
 ```bash
 user@host$ git clone https://github.com/cosmonaut-ok/restaurant.git restaurant
 user@host$ cd restaurant
-user@host$ ./bootstrap.sh
+user@host$ ./bootstrap.sh install # local installation
+user@host$ sudo ./bootstrap.sh install --global # global installation
+user@host$ . ~/.profile # only for local installation
+user@host$ restaurant # Enjoy
 ```
