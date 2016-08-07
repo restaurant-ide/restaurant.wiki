@@ -6,3 +6,6 @@
 
 - **Problem:** theme is not fully loads first time
 - **Solution:** reload configuration after boot (menu -> Restaurant -> Reload Restaurant configuration)
+
+***
+- **Problem:** theme is not applyed on new emacs frame
