@@ -54,3 +54,6 @@ You can use eamcs keybindings. You can find it [here](https://www.gnu.org/softwa
 ## How to change font on my restaurant
 - Go to menu, choose ``Options`` -> ``Set default font``
 - Set font
+
+## Flymake does not show warnings/style notes
+- It happens, when you still not fixed critical mistakes in your code
