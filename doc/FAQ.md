@@ -57,3 +57,7 @@ You can use eamcs keybindings. You can find it [here](https://www.gnu.org/softwa
 
 ## Flymake does not show warnings/style notes
 - It happens, when you still not fixed critical mistakes in your code
+
+## I am checking style errors/warnings/messages. How can I navigate through them
+- Use ``C-c ! n`` to go to next error
+- User ``C-c ! p`` to go to previous error
