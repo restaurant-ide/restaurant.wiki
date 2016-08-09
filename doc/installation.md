@@ -2,7 +2,7 @@
 
 ## Prepare
 
-**To use Restaurant, you must have working ruby, bundler, chef and kitchen**
+> To use Restaurant, you must have working **ruby, bundler, chef, knife, rspec and kitchen**
 
 ### Install RVM (optional)
 ```bash
@@ -15,11 +15,6 @@ user@host$ rvm docs generate-ri # optional. Generate documentation
 ## From binary
 ### Get Restaurant archive
 
-### Install required ruby gems, using bundler
-```bash
-user@host$ cd </path/to/unpacked/restaurant/>/scripts
-user@host$ bundle install
-```
 ### Run
 ```bash
 user@host$ cd </path/to/unpacked/restaurant/>/bin/restaurant
