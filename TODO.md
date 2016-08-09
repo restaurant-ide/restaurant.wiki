@@ -1,20 +1,20 @@
 # TODO: 
-**+ ecb [done]**
++ **ecb [done]**
 + minimap: https://www.emacswiki.org/emacs/MiniMap 
 + cask(WTF)
-**+ code snippets [done]**
-**+ flycheck/rubocop/foodcritic [done]**
-**+ flymake [done]**
++ **code snippets [done]**
++ **flycheck/rubocop/foodcritic [done]**
++ **flymake [done]**
 + projectile(?) 
-**+ webmode [done]**
++ **webmode [done]**
 + yaml-mode [partly]
 + xml-mode [partly]
 + json-mode [partly]
-**+ rvm [done]**
-**+ ri [done]**
++ **rvm [done]**
++ **ri [done]**
 + magit [partly]
 + rspec [partly]
-**+ kitchen [done]**
++ **kitchen [done]**
 + github
 + markdown [partly]
 **+ ruby [done]**
