@@ -17,5 +17,5 @@
 + **kitchen [done]**
 + github
 + markdown [partly]
-**+ ruby [done]**
-**+ chef [done]**
++ **ruby [done]**
++ **chef [done]**
