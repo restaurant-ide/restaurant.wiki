@@ -1,5 +1,5 @@
 # Restaurant
-
+[DOWNLOAD](https://github.com/cosmonaut-ok/restaurant/releases/download/0.1.0/restaurant-0.1.0.tar.gz)
 Some long sentence. [^footnote]
 
 Files and folders (respects [XDG directories specifications](https://specifications.freedesktop.org/basedir-spec/basedir-spec-0.6.html)):
