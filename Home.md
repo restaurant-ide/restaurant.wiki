@@ -8,11 +8,10 @@ There is no specialized Chef IDE for DevOps for free usage (there is editors, th
 
 ## Help
 
-- [Known Issues](knownIssues)
-- [FAQ](FAQ)
 - [Installation](installation)
-- [General](general)
+- [FAQ](FAQ)
 - [Files and Directories](filesAndDirectories)
+- [Known Issues](knownIssues)
 
 ## Modes
 
