@@ -16,6 +16,7 @@
 + rspec/chefspec [partly]
 + **kitchen [done]**
 + ruby-electric(?)
++ robe [partly]
 + github
 + markdown [partly]
 + **ruby [done]**
