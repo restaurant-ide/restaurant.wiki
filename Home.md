@@ -1,40 +1,8 @@
 # Restaurant
 
-TODO:
-ecb +
-minimap: https://www.emacswiki.org/emacs/MiniMap -
-cask(?) WTF
-snippets
-flycheck +
-flymake +
-projectile(?)
-webmode
-yaml-mode
-xml-mode
-json-mode
-rvm
-ri
-
---
-
-markdown-mode
-
---
-
-chef-mode
-foodcritic
-chefspec
-kitchen
-
-flycheck and flymake, rubocop, snippets, autocompletion/company-mode
-
-outline
-
-folding: https://www.emacswiki.org/emacs/hideshowvis.el
-
-Files and folders:
-rc.local.el - your local changes
-rc.custom.el - your custom changes via GUI
+Files and folders:[^footnote]: Test, [Link](https://google.com).
+~/.config/restaurant/restaurant.local.el - your local changes
+~/.config/restaurant/rc.custom.el - your custom changes via GUI
 
 ~/.config/restaurant/ - custom configfiles directory
 
