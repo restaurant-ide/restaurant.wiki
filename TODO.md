@@ -15,6 +15,7 @@
 + magit [partly]
 + rspec/chefspec [partly]
 + **kitchen [done]**
++ ruby-electric(?)
 + github
 + markdown [partly]
 + **ruby [done]**
@@ -26,3 +27,6 @@
 
 * GitHub: http://wikemacs.org/wiki/Github
 * https://www.emacswiki.org/emacs/rubikitch
+
+
+
