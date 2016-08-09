@@ -1,6 +1,6 @@
 # Restaurant
 
-[DOWNLOAD](https://github.com/cosmonaut-ok/restaurant/releases/download/0.1.0/restaurant-0.1.0.tar.gz) binary
+[DOWNLOAD](https://github.com/cosmonaut-ok/restaurant/releases/download/v0.1.0/restaurant-0.1.0.tar.gz) binary
 
 ## What is Restaurant IDE
 
