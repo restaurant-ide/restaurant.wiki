@@ -1,6 +1,6 @@
 # Restaurant
 
-Files and folders: [^footnote]: Test, [Link](https://google.com).
+Files and folders: [^footnote]
 ~/.config/restaurant/restaurant.local.el - your local changes
 ~/.config/restaurant/rc.custom.el - your custom changes via GUI
 
@@ -18,3 +18,5 @@ Files and folders: [^footnote]: Test, [Link](https://google.com).
 
 GitHub: http://wikemacs.org/wiki/Github
 https://www.emacswiki.org/emacs/rubikitch
+
+[^footnote]: Test, [Link](https://google.com).
