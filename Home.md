@@ -10,7 +10,7 @@ Files and folders:
 ~/.config/restaurant/ - custom configfiles directory
 
 - [Known Issues](doc/knownIssues.md)
-- [FAQ]
+- [FAQ](FAQ)
 - [Installation](doc/installation.md)
 - [General](doc/general.md)
 - [Ruby](doc/ruby.md)
