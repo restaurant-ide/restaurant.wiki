@@ -2,25 +2,26 @@
 
 Some long sentence. [^footnote]
 
-Files and folders:
+Files and folders (respects [XDG directories specifications](https://specifications.freedesktop.org/basedir-spec/basedir-spec-0.6.html)):
 
-~/.config/restaurant/restaurant.local.el - your local changes
-~/.config/restaurant/rc.custom.el - your custom changes via GUI
+* ~/.config/restaurant/restaurant.local.el - your local changes
+* ~/.config/restaurant/rc.custom.el - your custom changes via GUI
+* ~/.config/restaurant/ - custom configfiles directory
+* ~/.local/share/restaurant/themes - custom themes directory
 
-~/.config/restaurant/ - custom configfiles directory
-
-- [Known Issues](doc/knownIssues.md)
+- [General](general)
+## Help
+- [Known Issues](knownIssues)
 - [FAQ](FAQ)
-- [Installation](doc/installation.md)
-- [General](doc/general.md)
-- [Ruby](doc/ruby.md)
-- [Chef](doc/chef.md)
-- [Markdown](doc/markdown.md)
-- [Yaml](doc/yaml.md)
-- [Json](doc/json.md)
-- [XML](doc/xml.md)
+- [Installation](installation)
+- [General](general)
+## Modes
+- [Ruby](ruby)
+- [Chef](chef)
+- [Markdown](markdown)
+- [Yaml](yaml)
+- [Json](json)
+- [XML](xml)
 
 GitHub: http://wikemacs.org/wiki/Github
 https://www.emacswiki.org/emacs/rubikitch
-
-[^footnote]: Test, [Link](https://google.com).
