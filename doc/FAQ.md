@@ -56,14 +56,14 @@ You can use eamcs keybindings. You can find it [here](https://www.gnu.org/softwa
 - Set font
 
 ## Flymake does not show warnings/style notes
-- It happens, when you still not fixed critical mistakes in your code
+It happens, when you still not fixed critical mistakes in your code
 
 ## I am checking style errors/warnings/messages. How can I navigate through them
 - Use ``C-c ! n`` to go to next error
 - User ``C-c ! p`` to go to previous error
 
 ## I want to get more with external plugins
-- No problem. Restaurant has 2 plugin managers: standard emacs ``package`` and ``el-get``
+No problem. Restaurant has 2 plugin managers: standard emacs ``package`` and ``el-get``
 
 + pakcage
   - type ``package-list-packages`` to get list of plugins
