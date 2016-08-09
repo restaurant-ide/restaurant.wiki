@@ -21,3 +21,6 @@
 + **chef [done]**
 + **outline**
 + **code folding: https://www.emacswiki.org/emacs/hideshowvis.el [done]**
+
+* GitHub: http://wikemacs.org/wiki/Github
+* https://www.emacswiki.org/emacs/rubikitch
