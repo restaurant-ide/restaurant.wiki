@@ -64,9 +64,11 @@ You can use eamcs keybindings. You can find it [here](https://www.gnu.org/softwa
 
 ## I want to get more with external plugins
 - No problem. Restaurant has 2 plugin managers: standard emacs ``package`` and ``el-get``
+
 1.
   - type ``package-list-packages`` to get list of plugins
   - type ``package-install`` to install plugin
+
 2. 
   - type ``M-x`` -> ``el-get-list-packages`` to get list of plugins
   - type ``M-x`` -> ``el-get-install`` to install plugin
