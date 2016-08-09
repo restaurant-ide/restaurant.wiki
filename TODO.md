@@ -19,3 +19,5 @@
 + markdown [partly]
 + **ruby [done]**
 + **chef [done]**
++ **outline**
++ **code folding: https://www.emacswiki.org/emacs/hideshowvis.el [done]**
