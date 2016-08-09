@@ -9,6 +9,7 @@ Files and folders:
 
 ~/.config/restaurant/ - custom configfiles directory
 
+- [Known Issues](doc/knownIssues.md)
 - [FAQ](doc/FAQ.md)
 - [Installation](doc/installation.md)
 - [General](doc/general.md)
