@@ -68,7 +68,6 @@ You can use eamcs keybindings. You can find it [here](https://www.gnu.org/softwa
 1.
   - type ``package-list-packages`` to get list of plugins
   - type ``package-install`` to install plugin
-
 2. 
   - type ``M-x`` -> ``el-get-list-packages`` to get list of plugins
   - type ``M-x`` -> ``el-get-install`` to install plugin
