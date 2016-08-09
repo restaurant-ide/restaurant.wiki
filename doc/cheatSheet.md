@@ -2,7 +2,7 @@
 
 ## Generic keybindings
 
-|-------|-----------------|---------------------------|
+
 |Binding|Command          |Description                |
 |-------|-----------------|---------------------------|
 |C-<TAB>|company-yasnippet|Get yasnippet              |
