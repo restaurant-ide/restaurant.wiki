@@ -24,6 +24,3 @@ Files and folders (respects [XDG directories specifications](https://specificati
 - [Yaml](yaml)
 - [Json](json)
 - [XML](xml)
-
-GitHub: http://wikemacs.org/wiki/Github
-https://www.emacswiki.org/emacs/rubikitch
