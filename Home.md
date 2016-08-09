@@ -1,7 +1,9 @@
 # Restaurant
 
+Some long sentence. [^footnote]
+
 Files and folders:
-[^footnote]
+
 ~/.config/restaurant/restaurant.local.el - your local changes
 ~/.config/restaurant/rc.custom.el - your custom changes via GUI
 
