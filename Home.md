@@ -9,6 +9,8 @@ Files and folders (respects [XDG directories specifications](https://specificati
 * ~/.config/restaurant/ - custom configfiles directory
 * ~/.local/share/restaurant/themes - custom themes directory
 
+***
+
 - [General](general)
 ## Help
 - [Known Issues](knownIssues)
