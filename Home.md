@@ -1,8 +1,8 @@
 # Restaurant
 [DOWNLOAD](https://github.com/cosmonaut-ok/restaurant/releases/download/0.1.0/restaurant-0.1.0.tar.gz)
-Some long sentence. [^footnote]
 
-Files and folders (respects [XDG directories specifications](https://specifications.freedesktop.org/basedir-spec/basedir-spec-0.6.html)):
+## Files and folders
+(respects [XDG directories specifications](https://specifications.freedesktop.org/basedir-spec/basedir-spec-0.6.html)):
 
 * ~/.config/restaurant/restaurant.local.el - your local changes
 * ~/.config/restaurant/rc.custom.el - your custom changes via GUI
