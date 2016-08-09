@@ -2,7 +2,7 @@
 
 ## Prepare
 
-> To use Restaurant, you must have working **ruby, bundler, chef, knife, rspec and kitchen**
+**NOTE:** To use Restaurant, you must have working **ruby, bundler, chef, knife, rspec and kitchen**
 
 ### Install RVM (optional)
 ```bash
@@ -14,6 +14,7 @@ user@host$ rvm docs generate-ri # optional. Generate documentation
 
 ## From binary
 ### Get Restaurant archive
+[Download](https://github.com/cosmonaut-ok/restaurant/releases/download/0.1.0/restaurant-0.1.0.tar.gz)
 
 ### Run
 ```bash
