@@ -13,7 +13,7 @@
 + **rvm [done]**
 + **ri [done]**
 + magit [partly]
-+ rspec [partly]
++ rspec/chefspec [partly]
 + **kitchen [done]**
 + github
 + markdown [partly]
