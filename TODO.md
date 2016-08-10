@@ -1,5 +1,5 @@
 # TODO: 
-+ **ecb [done]**
++ **ecb (code/function browser) [done]**
 + minimap: https://www.emacswiki.org/emacs/MiniMap 
 + cask(WTF)
 + **code snippets [done]**
