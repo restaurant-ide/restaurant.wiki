@@ -6,7 +6,7 @@
 + **flycheck/rubocop/foodcritic [done]**
 + **flymake [done]**
 + projectile(?) 
-+ **webmode [done]**
++ webmode/mmm-mode for erb templates [partly]
 + yaml-mode [partly]
 + xml-mode [partly]
 + json-mode [partly]
