@@ -8,6 +8,26 @@
 
 There is no specialized Chef IDE for DevOps for free usage (there is RubyMine with chef plugin, but only for non-commercial usage, or paid). So, Restaurant is the project of ready-to-use chef IDE, integrated with ``ruby``, ``foodcritic``, ``chefspec``, ``knife`` and ``kitchen``.
 
+## Features
+
+* Syntax highlighting
+* Syntax checking
+* Style checking
+* Code completion
+* Code expansion (using templates)
+* Tests support (with rspec/chefspec/serverspec)
+* Integration tests support (with test kitchen)
+* Integrated git support
+* ERB templates support
+* Files navigation
+* Classes/Methods navigation
+* Integrated documentation support
+* xml/yaml/json/shell/markdown files syntax highlighting
+* markdown files preview support
+* RVM support
+* knife support (basic)
+* integrated shell
+
 ## Help
 
 - [Installation](installation)
