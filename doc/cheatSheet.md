@@ -26,5 +26,6 @@
 |M-! | | Call shell command directly from Restaurant |
 |C-c C-f| | format the region/buffer |
 |C-c C-p| | display a path to the object at point ![Lights, Camera, Action!](https://github.com/Sterlingg/json-snatcher/raw/master/Demo/demo.gif) |
+| F9 | | Toggle Code Browser windows |
 
 yas-next-field-or-maybe-expand
