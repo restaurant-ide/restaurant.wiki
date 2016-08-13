@@ -1,5 +1,13 @@
 # Restaurant Cheat Sheet
 
+## Shorting conventions
+* ``C-...`` - press: **Control+...** ex. _C-m is for "Control+M"_
+* ``M-...`` - press: **Alt+...** (as "Meta" key) _ex. M-x is for "Alt+x"_
+* ``S-...`` - press: **Shift+...** ex. S-1 is for _"Shift+1" or !_
+* ``s-...`` - press: **Winkey+...** (as "Super" key) _ex. s-d is for "Winkey+d"_
+**Combinations are accepted:**
+* ``C-M-S-k`` - press: **Control+Alt+Shift+k**
+
 ## Generic keybindings
 
 
@@ -11,5 +19,8 @@
 |C-c C-f|flash-cross      |Flash current line and current column   |
 |S-\<left arrow\> | | Switch to previous tab |
 |S-\<right arrow\> | | Switch to next tab |
+|M-x | | Call prompt to execute internal commands |
+|M-x | | Call prompt to execute internal commands |
+|M-! | | Call shell command directly from Restaurant |
 
 yas-next-field-or-maybe-expand
