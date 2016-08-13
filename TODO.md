@@ -1,27 +1,28 @@
-# TODO: 
+# TODO:
+## 0.1.X branch
+
 + **ecb (code/function browser) [done]**
 + minimap: https://www.emacswiki.org/emacs/MiniMap 
-+ cask(WTF)
 + **code snippets [done]**
 + **flycheck/rubocop/foodcritic [done]**
 + **flymake [done]**
-+ projectile(?) 
++ projectile [partly]
 + webmode/mmm-mode for erb templates [partly]
-+ yaml-mode [partly]
++ **yaml-mode [done]**
 + xml-mode [partly]
-+ json-mode [partly]
++ **json-mode [done]**
 + **rvm [done]**
 + **ri [done]**
-+ magit [partly]
-+ rspec/chefspec [partly]
++ **magit [done]**
++ **rspec/chefspec [done]**
 + **kitchen [done]**
-+ ruby-electric(?)
-+ robe [partly]
-+ github
-+ markdown [partly]
++ **ruby-electric [done]**
++ **robe [done]**
++ **github [done]**
++ **markdown [done]**
 + **ruby [done]**
 + **chef [done]**
-+ **outline**
++ outline
 + **code folding: https://www.emacswiki.org/emacs/hideshowvis.el [done]**
 
 ***
