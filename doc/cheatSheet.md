@@ -19,8 +19,8 @@
 |M-/    |dabbrev-expand   |Try to complete text, prognosing on current buffer content   |
 |<TAB>  |company-complete |Try to complete text automatically      |
 |C-c C-f|flash-cross      |Flash current line and current column   |
-|S-\<left arrow\> | | Switch to previous tab |
-|S-\<right arrow\> | | Switch to next tab |
+|S-\<left_arrow\> | | Switch to previous tab |
+|S-\<right_arrow\> | | Switch to next tab |
 |M-x | | Call prompt to execute internal commands |
 |M-x | | Call prompt to execute internal commands |
 |M-! | | Call shell command directly from Restaurant |
