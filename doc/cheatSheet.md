@@ -1,12 +1,12 @@
 # Restaurant Cheat Sheet
 
 ## Shorting conventions
-* ```C-...``` press: **Control+...** _ex. C-m is for "Control+M"_
-* ``M-...`` - press: **Alt+...** (as "Meta" key) _ex. M-x is for "Alt+x"_
-* ``S-...`` - press: **Shift+...** ex. S-1 is for _"Shift+1" or !_
-* ``s-...`` - press: **Winkey+...** (as "Super" key) _ex. s-d is for "Winkey+d"_
+* `C-...` means **press Control+...** _ex. C-m is for "Control+M"_
+* `M-...` means **press Alt+...** (as "Meta" key) _ex. M-x is for "Alt+x"_
+* `S-...` means **press Shift+...** ex. S-1 is for _"Shift+1" or !_
+* `s-...` means **press Winkey+...** (as "Super" key) _ex. s-d is for "Winkey+d"_
 **Combinations are accepted:**
-* ``C-M-S-k`` - press: **Control+Alt+Shift+k**
+* `C-M-S-k` - press: **Control+Alt+Shift+k**
 
 ## Generic keybindings
 
