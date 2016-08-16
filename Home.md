@@ -1,8 +1,8 @@
 # Restaurant
 
-[DOWNLOAD](https://github.com/cosmonaut-ok/restaurant/releases/download/v0.1.0/restaurant-0.1.0.tar.gz) GTK3 binary
+[DOWNLOAD](https://github.com/cosmonaut-ok/restaurant/releases/download/v0.1.2/restaurant-0.1.2gtk3.tar.gz) GTK3 binary
 
-[DOWNLOAD](https://github.com/cosmonaut-ok/restaurant/releases/download/v0.1.0/restaurant-0.1.0-gtk2.tar.gz) GTK2 binary
+[DOWNLOAD](https://github.com/cosmonaut-ok/restaurant/releases/download/v0.1.2/restaurant-0.1.2gtk2.tar.gz) GTK2 binary
 
 ## What is Restaurant IDE
 
