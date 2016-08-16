@@ -31,4 +31,38 @@
 * https://www.emacswiki.org/emacs/rubikitch
 
 
+***
 
+## Menus
+* Menu > Code > indent
+* Menu > Code > Move selected up/down
+* Menu > Code > Move line up/down
+* Menu > Code > Inspect (foodcritic, rubocop, flycheck?)
+* Refactor >
+* Navigate
+* Menu > Code > Completion
+* Menu > Code > Folding
+
+### Popup
+cut
+copy
+paste
+paste from history
+-
+undo
+redo
+-
+completion
+refactor
+folding
+goto (?)
+VS (git)
+Compare with clipboard (?)
+-
+save file
+-
+hide current window
+-
+open in new frame
+open console here
+open in github
