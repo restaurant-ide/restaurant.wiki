@@ -1,10 +1,6 @@
 # Restaurant
 
-[DOWNLOAD](https://github.com/restaurant-ide/restaurant/releases/download/v.0.1.2/restaurant-0.1.2-gtk3.tar.gz) GTK3 binary
-
-[DOWNLOAD](https://github.com/restaurant-ide/restaurant/releases/download/v.0.1.2/restaurant-0.1.2-gtk2.tar.gz) GTK2 binary
-
-[DOWNLOAD](https://github.com/restaurant-ide/restaurant/releases/download/v.0.1.2/restaurant-0.1.2-athena.tar.gz) Motif binary
+[DOWNLOAD](https://github.com/restaurant-ide/restaurant/releases/download/v0.3.1/restaurant-0.3.1-gtk3.tar.gz) binary
 
 ## What is Restaurant IDE
 
