@@ -56,4 +56,6 @@
 | C-S-F7 | unhighlight-regexp | unhighlight phrase |
 | M-F7 | projectile-grep | search in whole project |
 
+Typical flow: C-F3 -> S-F3 -> F3 -> F5 -> F6 -> F8 -> S-F9 -> (checkout to new branch, commit, push, create pull request)
+
 yas-next-field-or-maybe-expand
