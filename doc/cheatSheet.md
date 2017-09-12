@@ -26,6 +26,34 @@
 |M-! | | Call shell command directly from Restaurant |
 |C-c C-f| | format the region/buffer |
 |C-c C-p| | display a path to the object at point ![Lights, Camera, Action!](https://github.com/Sterlingg/json-snatcher/raw/master/Demo/demo.gif) |
-| F9 | | Toggle Code Browser windows |
+
+### F- group
+|Binding|Command          |Description                |
+|-------|-----------------|---------------------------|
+| F3   | berks-update | berks install/update |
+| C-F3 | rvm-use | rvm use ruby@gem |
+| S-F3 | bundle-update | bundle install/update |
+| | | |
+| F5 | foodcritic-check-project | |
+| S-F5 | foodcritic-check-current-file | |
+| F6 | rubocop-check-project | |
+| S-F6 | rubocop-check-current-file | |
+| | | |
+| F8 | rspec | |
+| C-F8 | rspec on current file | |
+| C-S-F8 | rspec on place | |
+| C-S-F9 | test-kitchen-verify-all | |
+| S-F9 | test-kitchen-verify <VM> | |
+| C-F9 | test-kitchen-converge-all | |
+| F9 | test-kitchen-converge | run kitchen converge <VM> |
+| F12 | open-console | unix shell |
+| C-F12 | ruby-switch-to-inf | ruby shell |
+| C-S-F12 | ielm | emacs shell |
+| F11 | toggle-code-browser | Fullscreen editor |
+| C-F11 | ecb-toggle-compile-window | Show/hide compile window |
+| F7/C-s | isearch-forward| search |
+| S-F7 | highlight-regexp | highlight phrase |
+| C-S-F7 | unhighlight-regexp | unhighlight phrase |
+| M-F7 | projectile-grep | search in whole project |
 
 yas-next-field-or-maybe-expand
